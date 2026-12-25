@@ -1,0 +1,26 @@
+.gradle/
+build/
+app/build/
+.kotlin/
+local.properties
+signing/writeti-release.jks
+signing/keystore.properties
+dist/
+*.log
+assets/icon/final/mockup*.png
+
+# Local build output & IDE files
+.gradle/
+.kotlin/
+build/
+dist/
+.idea/
+*.iml
+local.properties
+
+# Release signing material (never commit)
+*.jks
+*.keystore
+keystore.properties
+signing/
+keystore/
